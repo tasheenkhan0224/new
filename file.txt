@@ -1,2 +1,7 @@
 hello github
+<<<<<<< HEAD
 devops class
+=======
+todsy is a good day
+>>>>>>> feature1
+goodnight
